@@ -1,0 +1,15 @@
+{
+  "name": "xmemo",
+  "version": "0.1.0",
+  "description": "XMemo — user-owned long-term memory for AI agents. Store and recall memories across sessions, tools, and CLIs.",
+  "mcpServers": {
+    "memory_os": {
+      "httpUrl": "https://xmemo.dev/mcp",
+      "headers": {
+        "X-Memory-OS-Agent-ID": "gemini-cli",
+        "X-Memory-OS-Device-Label": "gemini-cli"
+      }
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
